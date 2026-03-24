@@ -2,3 +2,4 @@ test txt.
 aaa
 A
 B
+C
